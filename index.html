@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NL3D Estudio - Modelado e Impresión 3D</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navbar -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <i class="fas fa-cube"></i>
+                NL3D Estudio
+            </div>
+            <ul class="nav-menu">
+                <li class="nav-item">
+                    <a href="#inicio" class="nav-link">Inicio</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#servicios" class="nav-link">Servicios</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#nosotros" class="nav-link">Nosotros</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#redes" class="nav-link">Redes</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#contacto" class="nav-link">Contacto</a>
+                </li>
+            </ul>
+            <div class="hamburger">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="inicio" class="hero">
+        <div class="hero-content">
+            <h1 class="hero-title">NL3D Estudio</h1>
+            <p class="hero-subtitle">Modelado e Impresión 3D<br>Transformamos ideas en realidad</p>
+            <div class="hero-buttons">
+                <a href="#servicios" class="btn btn-primary">Ver Servicios</a>
+                <a href="#contacto" class="btn btn-secondary">Contactar</a>
+            </div>
+        </div>
+        <div class="hero-bg-animation"></div>
+    </section>
+
+    <!-- Servicios -->
+    <section id="servicios" class="servicios">
+        <div class="container">
+            <h2 class="section-title">Servicios</h2>
+            <div class="servicios-grid">
+                <div class="servicio-card">
+                    <div class="servicio-icon">
+                        <i class="fas fa-drafting-compass"></i>
+                    </div>
+                    <h3>Modelado 3D</h3>
+                    <p>Servicio de diseño en 3D de objetos para impresión y prototipos.</p>
+                </div>
+                <div class="servicio-card">
+                    <div class="servicio-icon">
+                        <i class="fas fa-print"></i>
+                    </div>
+                    <h3>Impresión 3D</h3>
+                    <p>Impresión de alta calidad con múltiples materiales. Prototipos funcionales, piezas personalizadas y producción en pequeña escala.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Nosotros -->
+    <section id="nosotros" class="nosotros">
+        <div class="container">
+            <h2 class="section-title">Sobre Nosotros</h2>
+            <div class="nosotros-content">
+                <div class="nosotros-text">
+                    <p>Soy <strong>Nicolás Leocata</strong>, fundador de NL3D Estudio, una empresa dedicada al modelado e impresión 3D.</p>
+                    <p>Me dedico a transformar ideas en soluciones concretas, desarrollando piezas personalizadas, prototipos y diseños funcionales adaptados a cada necesidad.</p>
+                    <p>Mi enfoque combina precisión técnica con una mirada práctica, buscando siempre optimizar cada diseño.</p>
+                    <p>En NL3D Estudio, cada trabajo es único, y el objetivo es ofrecer soluciones confiables y de alta calidad.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Redes -->
+    <section id="redes" class="redes">
+        <div class="container">
+            <h2 class="section-title">Redes</h2>
+            <p class="redes-intro">Elegi el canal que te quede mas comodo para hablar con NL3D Estudio.</p>
+            <div class="redes-grid">
+                <article class="red-social-card">
+                    <div class="red-social-icon whatsapp">
+                        <i class="fab fa-whatsapp"></i>
+                    </div>
+                    <h3>WhatsApp</h3>
+                    <p>Envianos tu consulta y abrimos el chat directo para responderte rapido.</p>
+                    <a
+                        href="https://wa.me/5491169361183"
+                        class="btn btn-primary social-btn"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                    >
+                        Abrir WhatsApp
+                    </a>
+                </article>
+                <article class="red-social-card">
+                    <div class="red-social-icon instagram">
+                        <i class="fab fa-instagram"></i>
+                    </div>
+                    <h3>Instagram</h3>
+                    <p>Segui nuestros trabajos, novedades y contenido en la cuenta oficial del estudio.</p>
+                    <a
+                        href="https://www.instagram.com/nl3destudio?igsh=cnNpdzNsejVnZWpu"
+                        class="btn btn-secondary social-btn"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                    >
+                        Ver Instagram
+                    </a>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contacto -->
+    <section id="contacto" class="contacto">
+        <div class="container">
+            <h2 class="section-title">Contacto</h2>
+            <form
+                class="contacto-form"
+                id="contactForm"
+                action="https://formsubmit.co/nl3destudio@gmail.com"
+                method="POST"
+            >
+                <input type="hidden" name="_subject" value="Nueva consulta desde NL3D Estudio">
+                <input type="hidden" name="_template" value="table">
+                <input type="hidden" name="_url" id="formUrl">
+                <input type="text" name="_honey" class="hidden-field" tabindex="-1" autocomplete="off">
+                <div class="form-group">
+                    <input type="text" id="nombre" name="nombre" placeholder="Tu nombre" required>
+                </div>
+                <div class="form-group">
+                    <input type="email" id="email" name="email" placeholder="Tu email" required>
+                </div>
+                <div class="form-group">
+                    <input type="tel" id="telefono" name="telefono" placeholder="Tu teléfono">
+                </div>
+                <div class="form-group">
+                    <textarea id="mensaje" name="mensaje" placeholder="Tu mensaje" rows="5" required></textarea>
+                </div>
+                <button type="submit" class="btn btn-primary">Enviar Mensaje</button>
+                <p class="form-status" id="formStatus" aria-live="polite"></p>
+            </form>
+        </div>
+    </section>
+
+    <a
+        href="https://wa.me/5491169361183"
+        class="whatsapp-float"
+        target="_blank"
+        rel="noopener noreferrer"
+        aria-label="Abrir chat de WhatsApp"
+        title="Escribinos por WhatsApp"
+    >
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <i class="fas fa-cube"></i>
+                    <div>
+                        <h3>NL3D Estudio</h3>
+                        <p>Modelado e Impresión 3D</p>
+                    </div>
+                </div>
+                <div class="footer-contact">
+                    <p><i class="fas fa-phone"></i> 11 6936-1183</p>
+                    <p><i class="fas fa-envelope"></i> nl3destudio@gmail.com</p>
+                    <p><i class="fab fa-instagram"></i> <a href="https://www.instagram.com/nl3destudio?igsh=cnNpdzNsejVnZWpu" target="_blank" rel="noopener noreferrer">Instagram</a></p>
+                    <p><i class="fab fa-whatsapp"></i> <a href="https://wa.me/5491169361183" target="_blank" rel="noopener noreferrer">WhatsApp</a></p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 NL3D Estudio. Todos los derechos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
